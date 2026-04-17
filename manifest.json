@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "YB Simple Dict",
+  "version": "1.0",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://fanyi-api.baidu.com/*",
+    "https://dict.youdao.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ],
+  "options_page": "options.html"
+}

@@ -1,0 +1,24 @@
+#yb-dict-popup {
+  position: absolute;
+  background: #1e1e1e;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  z-index: 9999;
+  max-width: 260px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.word {
+  font-weight: bold;
+}
+
+.phonetic {
+  color: #aaa;
+  margin-top: 4px;
+}
+
+.meaning {
+  margin-top: 6px;
+}
